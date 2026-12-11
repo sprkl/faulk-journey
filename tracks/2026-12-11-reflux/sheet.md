@@ -263,7 +263,7 @@ Lead check: Chant, mesures 73–76 (dernière voix), −18,64 / −20,94 : 2,30 
 
 - **Trois tours de mesure** : au premier, l'accroche à −9 dB se lisait 1,0 dB (enterrée) et le chant à −8 dB 2,9 dB au contre-chant et 4,0 dB en fin de phrase ; l'accroche est montée à −7,5 dB, l'arpège descendu à −14,5 dB, le chant à −10 dB. Au deuxième, l'accroche seule avec la nappe (dépouille) se lisait 5,5 dB et le chant 6,2 dB sur sa dernière note : d'où les couloirs de volume de l'accroche et du chant.
 - **Niveaux par section** (dBFS RMS) : sommet −15,4 ; dépouille −19,9 ; regain −18,8 puis −16,7, −14,6 et −15,0 ; second sommet −15,2 et −15,5 ; dissolution −14,6, −16,4, −19,0, −24,7 ; dernière voix −18,6 et −18,8. Le regain (33–40) et le début de la dissolution (57–60) sortent 0,6 à 0,8 dB au-dessus du sommet d'ouverture : deux mélodies y sonnent ensemble. Laissé ainsi ; à reprendre à l'oreille.
-- **Balance gauche / droite** : à 0,1 dB près jusqu'à la mesure 56 ; 0,3 à 0,5 dB à gauche de 57 à 64, 1,6 dB à gauche de 69 à 72 (passage à −24,7 dBFS), 1,0 dB à gauche de 77 à 80 : la Reverb de la nappe (mélange 40 %) penche sur ces accords (#1162).
+- **Balance gauche / droite** : à 0,4 dB près jusqu'à la mesure 56 (0,4 dB à droite de 29 à 32) ; 0,3 à 0,5 dB à gauche de 57 à 64, 1,6 dB à gauche de 69 à 72 (passage à −24,7 dBFS), 1,0 dB à gauche de 77 à 80 : la Reverb de la nappe (mélange 40 %) penche sur ces accords (#1162).
 - **Laissé à l'oreille** : le balancement du charley, le pompage de la nappe, la couleur du phaser, la présence du contre-chant.
 - **Version suivante** : un lead empilé désaccordé pour l'accroche ; la note commune vraiment tenue à travers la montée ; une montée de bruit avant 41 ; le regain et la dissolution ramenés sous le sommet.
 
